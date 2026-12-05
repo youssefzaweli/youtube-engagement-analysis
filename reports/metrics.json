@@ -1,0 +1,19 @@
+{
+  "threshold": 0.0459,
+  "n_train": 4788,
+  "n_test": 1450,
+  "models": {
+    "Baseline (hasard)": {
+      "roc_auc": 0.5,
+      "pr_auc": 0.276
+    },
+    "Régression logistique": {
+      "roc_auc": 0.757,
+      "pr_auc": 0.492
+    },
+    "Gradient Boosting": {
+      "roc_auc": 0.771,
+      "pr_auc": 0.54
+    }
+  }
+}

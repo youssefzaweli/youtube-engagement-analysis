@@ -1,0 +1,17 @@
+,auc_drop
+category,0.1342
+title_len,0.041
+desc_n_links,0.0329
+title_caps_ratio,0.0324
+publish_hour,0.0166
+desc_len,0.0091
+n_tags,0.0079
+title_has_official,0.005
+title_has_number,0.0029
+title_words,0.0009
+title_has_exclamation,0.0006
+title_has_brackets,0.0002
+title_has_emoji,0.0
+is_weekend,0.0
+title_has_question,-0.0003
+publish_weekday,-0.0052
